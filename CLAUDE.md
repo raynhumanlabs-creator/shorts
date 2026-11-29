@@ -44,7 +44,8 @@ Fix every "yes" before posting:
 2. In the Composio remote workbench, download
    `https://raw.githubusercontent.com/raynhumanlabs-creator/shorts/main/videos/<file>`,
    stage it with `upload_local_file(path)` and take the returned `s3key`.
-3. Upload with `YOUTUBE_MULTIPART_UPLOAD_VIDEO`, setting `categoryId` "15" (Pets & Animals), `privacyStatus` "public",
+3. Upload with `YOUTUBE_MULTIPART_UPLOAD_VIDEO`, setting `categoryId` "15" (Pets & Animals), `privacyStatus` "public"
+   (or "private" for a scheduled post, then `send_later` at the slot time sets it public with `YOUTUBE_UPDATE_VIDEO`),
    and a title under 70 characters that ends with `#shorts`. Call it **once**: a re-run creates a duplicate video.
    The description must end with:
    `Piano: Salamander Grand Piano by Alexander Holm (CC BY 3.0). Voices: Kokoro TTS. Animated with code.`
@@ -53,4 +54,6 @@ Fix every "yes" before posting:
 
 ## Schedule
 Four Shorts a day for a US Eastern audience, live at about **11:30 AM, 2:30 PM, 6:30 PM and 9:00 PM ET**.
-Each scheduled session makes one Short and posts it as soon as it passes review.
+The schedule runs inside the original Claude session, the one with the Composio connector and push access to this repo,
+at about 10:13 AM, 1:13 PM, 5:13 PM and 7:13 PM ET. Each run makes one Short for the next free slot, uploads it
+privately, and uses `send_later` to make it public at the slot time.
