@@ -1,0 +1,56 @@
+# StoryLowSo Shorts: production and posting playbook
+
+This repo makes and posts YouTube Shorts for the channel **StoryLowSo** (@storylowso).
+Every Short is generated entirely in code: a low-poly 3D software renderer (numpy + Pillow,
+painter's algorithm), Kokoro TTS voices, and synthesized or sampled music. Nothing is filmed and no real person appears.
+
+## Setup (fresh session)
+```bash
+bash setup.sh          # pip deps, ffmpeg, Kokoro model (~350 MB from GitHub), Salamander piano samples
+```
+Rendering uses 4 worker processes; a ~40 s Short takes about 2–4 minutes to render.
+
+## Making a new Short
+1. Read `posted.md` and pick a **new** dog topic. Don't repeat a format posted in the last 7 days.
+   Proven formats: "What if your dog could…", "In this town…", "What your dog does when you leave",
+   POV / dog's perspective, dog explains a weird habit, dog vs. object (vacuum, vet, bath, mailman).
+   Every Short needs a funny setup and an emotional or sweet twist at the end.
+2. Copy the newest episode folder as a starting point (currently `episodes/2026-11-29-what-your-dog-does-when-you-leave/`,
+   which has the most advanced engine: corgi model, blinking, depth of field, sampled piano, seamless loop).
+   Name the folder `episodes/YYYY-MM-DD-slug/`.
+3. Write `script.py` (scene, speaker, text, speed), then run `python3 tts.py` and check total speech is about 25–32 s.
+4. Write the scenes in `movie.py` (sets, choreography, cameras, timeline gaps, sound-effect markers, music markers).
+5. Preview: `python3 movie.py preview 0.2,2,5,...` gives `p_*.png`. Put them on one contact sheet and **look at it**.
+6. Run the **review** below, fix everything it finds, preview again.
+7. Render: `python3 movie.py /tmp/out.mp4`, then pull frames from the real MP4 (start, middle, last frame) and check them.
+
+## Review: look at it as a hypercritical 16-year-old
+Fix every "yes" before posting:
+- **Hook:** is the first second boring? There must be motion, a sound and on-screen hook text at frame 1.
+- **Length:** over 40 s? Cut it. Target 30–40 s, with a new shot every 2–4 s.
+- **Framing:** is any character cut off or out of frame? The portrait frame is narrow, so keep subjects near the centre.
+- **Physics:** any sliding feet, floating, clipping through walls or furniture, snapping turns or popping poses?
+  Gait phase must come from distance travelled, everything needs a shadow, and turns and pose changes must be eased.
+- **Dead faces:** characters must blink, the talking dog's head bobs with the voice, and ears and tails have motion.
+- **AI tells:** is the voice monotone? Split sentences, vary speed, add pauses and breaths, use contractions.
+  Does the music sound like a ringtone? Use the sampled piano and real-sounding drums.
+- **Text:** do captions cover the subject, or clash with hook text or time cards? Is anything unreadable?
+- **Render glitches:** long thin meshes mis-sort in the painter's algorithm, so split them into segments.
+- **Loop:** does the last frame flow into the first? A seamless loop gets rewatches.
+- **Story:** does the script actually make sense? Would a teenager share it?
+
+## Posting (Composio YouTube toolkit)
+1. Copy the MP4 to `videos/YYYY-MM-DD-slug.mp4`, commit and `git push origin main`. The repo is public.
+2. In the Composio remote workbench, download
+   `https://raw.githubusercontent.com/raynhumanlabs-creator/shorts/main/videos/<file>`,
+   stage it with `upload_local_file(path)` and take the returned `s3key`.
+3. Upload with `YOUTUBE_MULTIPART_UPLOAD_VIDEO`, setting `categoryId` "15" (Pets & Animals), `privacyStatus` "public",
+   and a title under 70 characters that ends with `#shorts`. Call it **once**: a re-run creates a duplicate video.
+   The description must end with:
+   `Piano: Salamander Grand Piano by Alexander Holm (CC BY 3.0). Voices: Kokoro TTS. Animated with code.`
+4. Confirm with `YOUTUBE_GET_VIDEO_DETAILS_BATCH`, add a row to `posted.md`, commit and push.
+5. If rendering or uploading fails, **don't post a broken or half-checked video.** Log what failed in `posted.md` and stop.
+
+## Schedule
+Four Shorts a day for a US Eastern audience, live at about **11:30 AM, 2:30 PM, 6:30 PM and 9:00 PM ET**.
+Each scheduled session makes one Short and posts it as soon as it passes review.

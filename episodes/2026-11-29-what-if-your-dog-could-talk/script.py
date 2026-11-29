@@ -1,0 +1,20 @@
+# (scene, speaker, text, speed)   speaker: N narrator, D dog, W narrator whisper
+LINES = [
+ ("title","N","What if your dog could talk... for just one day?",0.95),
+ ("bed","N","Seven in the morning. Max wakes you up.",0.95),
+ ("bed","D","Morning! So... the bowl's empty. I've been staring at it since four.",1.0),
+ ("mail","N","Nine o'clock. The mailman walks by.",0.95),
+ ("mail","D","Six years this guy's been coming here. Six years I've told him to leave. And he just... keeps coming back. Honestly? Respect.",1.0),
+ ("beach","N","At noon, you take him to the beach. His favorite place.",0.95),
+ ("beach","D","I love it here. The sand... the smells... you.",0.95),
+ ("sunset","D","Hey... can I tell you something? My legs hurt on the stairs now. I just didn't want you to worry.",0.92),
+ ("sunset","D","You're the best thing that ever happened to me.",0.9),
+ ("shake","N","Then... the ground started to shake.",0.92),
+ ("shake","W","The sea... it's pulling back.",0.85),
+ ("shake","N","On the horizon, a wave. But it wasn't water.",0.92),
+ ("shake","N","It was dogs. Thousands of dogs.",0.92),
+ ("run","D","Oh! Look! Friends!",1.05),
+ ("run","N","And before you could stop him... he ran to them.",0.92),
+ ("after","N","When the wave pulled back, the beach was empty. Only his collar was left in the sand.",0.88),
+ ("after","N","Hug your dog today.",0.85),
+]
