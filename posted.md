@@ -4,3 +4,6 @@ One row per Short. Times are US Eastern. Keep it up to date: future sessions rea
 
 | Date (ET) | Slot | Title | Topic / format | YouTube ID | File |
 |---|---|---|---|---|---|
+| 2026-11-29 | 2:00 PM (posted on request) | What your dog ACTUALLY does when you leave 🐶 #shorts | "What your dog does when you leave", corgi, seamless loop | Oiv9hX3wlVk | videos/2026-11-29-what-your-dog-does-when-you-leave.mp4 |
+| 2026-11-29 | 6:30 PM (uploaded private, made public at slot) | What if your dog could talk for one day? 🐶🌊 #shorts | "What if your dog could talk", sad twist, dog tsunami | Vppjn_fBx-4 | videos/2026-11-29-what-if-your-dog-could-talk.mp4 |
+| 2026-11-29 | 9:00 PM (uploaded private, made public at slot) | In this town, dogs run everything 🐶 #shorts | "In this town…", old dog waits at the bus stop | Zd6s31o3Dko | videos/2026-11-29-in-this-town.mp4 |
