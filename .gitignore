@@ -1,7 +1,7 @@
 episodes/*/vo/*.wav
 episodes/*/vo/meta.json
 episodes/*/mix.wav
-episodes/*/mouth.np*
+episodes/*/mouth*.np*
 episodes/*/p_*.png
 episodes/*/contact*.png
 episodes/*/f_*.png
