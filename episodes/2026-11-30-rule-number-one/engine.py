@@ -1,5 +1,32 @@
-"""Tiny low-poly software 3D renderer (numpy + PIL, painter's algorithm, flat shading, fog)."""
+"""Tiny low-poly software 3D renderer (numpy + numba z-buffer, flat shading, fog)."""
 import math
+from numba import njit
+
+@njit(cache=True)
+def _raster(X, Y, IZ, CL, img, zbuf):
+    """per-pixel depth test (1/z, larger = nearer); flat colour per triangle"""
+    H, W = zbuf.shape
+    for t in range(X.shape[0]):
+        x0, x1, x2 = X[t, 0], X[t, 1], X[t, 2]; y0, y1, y2 = Y[t, 0], Y[t, 1], Y[t, 2]
+        area = (x1 - x0) * (y2 - y0) - (x2 - x0) * (y1 - y0)
+        if abs(area) < 1e-9: continue
+        ia = 1.0 / area
+        xa = max(0, int(min(x0, x1, x2))); xb = min(W - 1, int(max(x0, x1, x2)) + 1)
+        ya = max(0, int(min(y0, y1, y2))); yb = min(H - 1, int(max(y0, y1, y2)) + 1)
+        z0, z1, z2 = IZ[t, 0], IZ[t, 1], IZ[t, 2]
+        r, g, b = CL[t, 0], CL[t, 1], CL[t, 2]
+        for py in range(ya, yb + 1):
+            fy = py + 0.5
+            for px in range(xa, xb + 1):
+                fx = px + 0.5
+                w0 = ((x1 - fx) * (y2 - fy) - (x2 - fx) * (y1 - fy)) * ia
+                w1 = ((x2 - fx) * (y0 - fy) - (x0 - fx) * (y2 - fy)) * ia
+                w2 = 1.0 - w0 - w1
+                if w0 < 0 or w1 < 0 or w2 < 0: continue
+                iz = w0 * z0 + w1 * z1 + w2 * z2
+                if iz > zbuf[py, px]:
+                    zbuf[py, px] = iz
+                    img[py, px, 0] = r; img[py, px, 1] = g; img[py, px, 2] = b
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
@@ -183,21 +210,21 @@ def render(fr, cam, env, W, H, ss=2, dof=None):
             col = col * (1 - f) + fog[None] * f
         else:
             col = np.where(Em[idx][:, None], Cl[idx], col)
-        col = np.clip(col, 0, 255).astype(int)
-        zm = Z[idx].mean(1); o = np.argsort(-(zm - Bi[idx]), kind='stable')
-        P = np.clip(np.stack([xs[idx], ys[idx]], -1), -40000, 40000)[o].reshape(len(o), 6).tolist()
-        cols = [tuple(c) for c in col[o].tolist()]
-        batches.append((P, cols, zm[o].tolist()))
-    def draw(dd, sel):
-        poly = dd.polygon
-        for P, cols, zz in batches:
-            for p, c, z in zip(P, cols, zz):
-                if sel(z): poly(p, fill=c, outline=c)
+        col = np.clip(col, 0, 255)
+        batches.append((xs[idx], ys[idx], Z[idx], col))
+    base = np.asarray(img, dtype=np.float32).copy()
+    zbuf = np.zeros((H2, W2))
+    if batches:
+        X = np.concatenate([q[0] for q in batches]); Y = np.concatenate([q[1] for q in batches])
+        Zs = np.concatenate([q[2] for q in batches]); CL = np.concatenate([q[3] for q in batches]).astype(np.float32)
+        _raster(X, Y, 1.0 / np.maximum(Zs, 1e-4), CL, base, zbuf)
+    out = Image.fromarray(np.clip(base, 0, 255).astype(np.uint8))
     if dof:
         zs, rad = dof
-        draw(d, lambda z: z > zs)
-        img = img.filter(ImageFilter.GaussianBlur(rad * ss))
-        draw(ImageDraw.Draw(img), lambda z: z <= zs)
-    else:
-        draw(d, lambda z: True)
+        depth = np.where(zbuf > 0, 1.0 / np.maximum(zbuf, 1e-9), 1e9)
+        blur = np.asarray(out.filter(ImageFilter.GaussianBlur(rad * ss)), dtype=np.float32)
+        m = np.clip((depth - zs) / (0.25 * zs), 0, 1)
+        m = np.asarray(Image.fromarray((m * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(2 * ss)), dtype=np.float32)[..., None] / 255
+        out = Image.fromarray(np.clip(np.asarray(out, dtype=np.float32) * (1 - m) + blur * m, 0, 255).astype(np.uint8))
+    img = out
     return img.reduce(ss) if ss > 1 else img

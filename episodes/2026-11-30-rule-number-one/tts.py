@@ -5,8 +5,8 @@ from kokoro_onnx import Kokoro
 import os
 K=os.environ.get('KOKORO_DIR', os.path.expanduser('~/.cache/shorts/kokoro')) + '/'
 k=Kokoro(K+'kokoro-v1.0.onnx',K+'voices-v1.0.bin'); g=k.get_voice_style
-VO={'N': g('af_heart'), 'K': 0.6*g('am_puck')+0.4*g('af_sky'), 'P': 0.7*g('am_onyx')+0.3*g('bm_george')}
-PITCH={'K': 1.16, 'P': 0.93}
+VO={'N': g('af_heart'), 'K': g('af_bella'), 'P': 0.8*g('bm_lewis')+0.2*g('bm_george')}
+PITCH={'K': 1.08, 'P': 0.9}
 SR=24000; rs=np.random.RandomState(3)
 def bp(x,lo,hi):
     X=np.fft.rfft(x); f=np.fft.rfftfreq(len(x),1/SR); g_=np.ones_like(f)
