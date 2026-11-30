@@ -9,3 +9,4 @@ One row per Short. Times are US Eastern. Keep it up to date: future sessions rea
 | 2026-11-29 | 9:00 PM slot, actually went public 2026-11-30 5:25 AM (release stalled on approval) | In this town, dogs run everything 🐶 #shorts | "In this town…", old dog waits at the bus stop | Zd6s31o3Dko | videos/2026-11-29-in-this-town.mp4 |
 | 2026-11-29 | test run (posted on completion, 2:39 PM) | Why your dog HATES the vacuum 🐶 #shorts | Dog vs. object: corgi vs. the vacuum, Mister Squeaks rescue, loops to "next Saturday" | SVaemgzcrco | videos/2026-11-29-why-your-dog-hates-the-vacuum.mp4 |
 | 2026-11-30 | 6:41 AM (posted on request, supplied by the user) | Rule #1: Never feed the stray dog 🐶 #shorts | School rule vs. stray dog; Leo feeds him in the rain; new rule "the dog eats first" | rZvBzDoGdRw | videos/2026-11-30-rule-number-one.mp4 |
+| 2026-11-30 | 11:30 AM: skipped by request (three Shorts already went live this morning) | — | — | — | — |

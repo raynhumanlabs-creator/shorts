@@ -15,7 +15,10 @@ Rendering uses 4 worker processes; a ~40 s Short takes about 2–4 minutes to re
    Proven formats: "What if your dog could…", "In this town…", "What your dog does when you leave",
    POV / dog's perspective, dog explains a weird habit, dog vs. object (vacuum, vet, bath, mailman).
    Every Short needs a funny setup and an emotional or sweet twist at the end.
-2. Copy the newest episode folder as a starting point (currently `episodes/2026-11-29-why-your-dog-hates-the-vacuum/`,
+   **Never use the same main character and the same set as the previous Short.** Two near-identical Shorts in a row
+   flopped (the vacuum Short got 12 views right after "when you leave" took off). Alternate breeds (the corgi, the
+   golden retriever and other `dog()` models in `chars.py`) and sets (living room, street and yard, beach, bus stop, school).
+2. Copy the newest episode folder as a starting point for the **engine**, not the look (currently `episodes/2026-11-29-why-your-dog-hates-the-vacuum/`,
    which has the most advanced engine: corgi with sad and sly eyebrows, blinking, depth of field, sampled piano,
    seamless loop, a closet set, and a renderer that handles cameras looking up past the horizon).
    Name the folder `episodes/YYYY-MM-DD-slug/`.
@@ -54,6 +57,11 @@ Fix every "yes" before posting:
 5. If rendering or uploading fails, **don't post a broken or half-checked video.** Log what failed in `posted.md` and stop.
 
 ## Schedule
+**Spacing rule:** a Short must go public at least 2.5 hours after the previous one, whether it was scheduled or posted
+by hand. Check the most recent go-live time in `posted.md`. If the next slot is too close, skip it: add a row
+saying "skipped (spacing)" and stop. Several Shorts from a new channel going public close together compete for the
+same test audience.
+
 Four Shorts a day for a US Eastern audience, live at about **11:30 AM, 2:30 PM, 6:30 PM and 9:00 PM ET**.
 The schedule runs inside the original Claude session, the one with the Composio connector and push access to this repo,
 at about 10:13 AM, 1:13 PM, 5:13 PM and 7:13 PM ET. Each run makes one Short for the next free slot, uploads it
