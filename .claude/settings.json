@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__composio_for_you__COMPOSIO_SEARCH_TOOLS",
+      "mcp__composio_for_you__COMPOSIO_GET_TOOL_SCHEMAS",
+      "mcp__composio_for_you__COMPOSIO_MULTI_EXECUTE_TOOL",
+      "mcp__composio_for_you__COMPOSIO_REMOTE_WORKBENCH",
+      "mcp__claude-code-remote__send_later"
+    ]
+  }
+}
