@@ -13,3 +13,4 @@ One row per Short. Times are US Eastern. Keep it up to date: future sessions rea
 | 2026-11-30 | 2:30 PM: missed (usage limit delayed the 1:13 PM run by about 2 h) | — | — | — | — |
 | 2026-11-30 | 6:30 PM slot, actually went public 5:45 AM (released on request after the approval stall) | Your dog explains his WEIRD habits 🐶 #shorts | Dog explains a weird habit: Max the golden retriever, bedroom, head tilt / spins / bathroom, sweet twist "that's my job" | 3w9lZo_Bc0U | videos/2026-11-30-your-dog-explains-his-weird-habits.mp4 |
 | 2026-11-30 | 9:00 PM: skipped (YouTube steps are waiting for approval, so nothing can post unattended) | — | — | — | — |
+| 2026-12-01 | 11:30 AM: missed (puppy Short was ready, but the YouTube upload waited for approval) | — | — | — | — |
