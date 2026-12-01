@@ -11,4 +11,5 @@ One row per Short. Times are US Eastern. Keep it up to date: future sessions rea
 | 2026-11-30 | 6:41 AM (posted on request, supplied by the user) | Rule #1: Never feed the stray dog 🐶 #shorts | School rule vs. stray dog; Leo feeds him in the rain; new rule "the dog eats first" | rZvBzDoGdRw | videos/2026-11-30-rule-number-one.mp4 |
 | 2026-11-30 | 11:30 AM: skipped by request (three Shorts already went live this morning) | — | — | — | — |
 | 2026-11-30 | 2:30 PM: missed (usage limit delayed the 1:13 PM run by about 2 h) | — | — | — | — |
-| 2026-11-30 | 6:30 PM (uploaded private, release scheduled for the slot) | Your dog explains his WEIRD habits 🐶 #shorts | Dog explains a weird habit: Max the golden retriever, bedroom, head tilt / spins / bathroom, sweet twist "that's my job" | 3w9lZo_Bc0U | videos/2026-11-30-your-dog-explains-his-weird-habits.mp4 |
+| 2026-11-30 | 6:30 PM slot: release blocked, still private (the publish step is waiting for approval) | Your dog explains his WEIRD habits 🐶 #shorts | Dog explains a weird habit: Max the golden retriever, bedroom, head tilt / spins / bathroom, sweet twist "that's my job" | 3w9lZo_Bc0U | videos/2026-11-30-your-dog-explains-his-weird-habits.mp4 |
+| 2026-11-30 | 9:00 PM: skipped (YouTube steps are waiting for approval, so nothing can post unattended) | — | — | — | — |
