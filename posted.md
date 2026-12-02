@@ -15,3 +15,5 @@ One row per Short. Times are US Eastern. Keep it up to date: future sessions rea
 | 2026-11-30 | 9:00 PM: skipped (YouTube steps are waiting for approval, so nothing can post unattended) | — | — | — | — |
 | 2026-12-01 | 11:30 AM: missed (puppy Short was ready, but the YouTube upload waited for approval) | — | — | — | — |
 | 2026-12-01 | 2:30 PM: missed (staging the puppy Short waited for approval again) | — | — | — | — |
+| 2026-12-01 | 6:30 PM: missed (waiting for your choice; YouTube steps need approval) | — | — | — | — |
+| 2026-12-01 | 9:00 PM: skipped (same; the puppy Short is still ready to post) | — | — | — | — |
