@@ -19,3 +19,4 @@ One row per Short. Times are US Eastern. Keep it up to date: future sessions rea
 | 2026-12-01 | 9:00 PM: skipped (same; the puppy Short is still ready to post) | — | — | — | — |
 | 2026-12-02 | 11:30 AM: skipped (waiting for your choice; uploads need approval, puppy Short still ready) | — | — | — | — |
 | 2026-12-02 | 2:30 PM: skipped (still waiting for your choice; puppy Short ready) | — | — | — | — |
+| 2026-12-02 | 6:30 PM: skipped (still waiting for your choice; puppy Short ready) | — | — | — | — |
