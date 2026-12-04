@@ -26,3 +26,4 @@ One row per Short. Times are US Eastern. Keep it up to date: future sessions rea
 | 2026-12-03 | 6:30 PM: skipped (still waiting for your choice; puppy Short ready) | — | — | — | — |
 | 2026-12-03 | 9:00 PM: skipped (still waiting for your choice; puppy Short ready) | — | — | — | — |
 | 2026-12-04 | 10:01 AM (posted on request) | POV: You're a puppy on your first night home 🐶 #shorts | POV format: puppy, living room with stairs and mirror gag, lights out, loops on the sleepy close-up | 9h6opXzl7LU | videos/2026-12-01-pov-puppy-first-night-home.mp4 |
+| 2026-12-04 | 11:30 AM: skipped (spacing: the puppy Short went live at 10:01 AM) | — | — | — | — |
