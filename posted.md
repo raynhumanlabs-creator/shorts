@@ -24,3 +24,4 @@ One row per Short. Times are US Eastern. Keep it up to date: future sessions rea
 | 2026-12-03 | 11:30 AM: skipped (still waiting for your choice; puppy Short ready) | — | — | — | — |
 | 2026-12-03 | 2:30 PM: skipped (still waiting for your choice; puppy Short ready) | — | — | — | — |
 | 2026-12-03 | 6:30 PM: skipped (still waiting for your choice; puppy Short ready) | — | — | — | — |
+| 2026-12-03 | 9:00 PM: skipped (still waiting for your choice; puppy Short ready) | — | — | — | — |
