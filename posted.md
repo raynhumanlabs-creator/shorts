@@ -29,3 +29,4 @@ One row per Short. Times are US Eastern. Keep it up to date: future sessions rea
 | 2026-12-04 | 11:30 AM: skipped (spacing: the puppy Short went live at 10:01 AM) | — | — | — | — |
 | 2026-12-04 | 2:30 PM: missed (translator Short rendered and pushed, but the Composio upload waited on an approval nobody answered; moved to 6:30 PM) | — | — | — | videos/2026-12-04-we-put-a-translator-on-our-dog.mp4 |
 | 2026-12-04 | 6:30 PM: missed (Composio staging waited on an approval nobody answered; translator Short moved to 9:00 PM) | — | — | — | videos/2026-12-04-we-put-a-translator-on-our-dog.mp4 |
+| 2026-12-04 | 9:00 PM: missed (Composio staging waited on an approval nobody answered; translator Short moved to Dec 5 11:30 AM) | — | — | — | videos/2026-12-04-we-put-a-translator-on-our-dog.mp4 |
