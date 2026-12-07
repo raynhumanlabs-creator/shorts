@@ -39,3 +39,4 @@ One row per Short. Times are US Eastern. Keep it up to date: future sessions rea
 | 2026-12-06 | 6:30 PM: missed (translator Short release waited on an approval nobody answered; still private) | — | — | — | — |
 | 2026-12-06 | 9:00 PM: missed (translator Short release waited on an approval nobody answered; still private) | — | — | — | — |
 | 2026-12-07 | 11:30 AM: missed (translator Short release waited on an approval nobody answered; still private) | — | — | — | — |
+| 2026-12-07 | 2:30 PM: missed (translator Short release waited on an approval nobody answered; still private) | — | — | — | — |
