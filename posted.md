@@ -51,3 +51,4 @@ One row per Short. Times are US Eastern. Keep it up to date: future sessions rea
 | 2026-12-09 | 6:30 PM: missed (translator Short release waited on an approval nobody answered; still private) | — | — | — | — |
 | 2026-12-09 | 9:00 PM: missed (translator Short release waited on an approval nobody answered) | — | — | — | — |
 | 2026-12-10 | 8:42 AM (went live; delayed release, uploaded Dec 5) | We put a translator on our dog for one day 🐶 #shorts | Translator collar: golden retriever, front yard and porch, loops on the porch close-up | lW1yMfEhXbs | videos/2026-12-04-we-put-a-translator-on-our-dog.mp4 |
+| 2026-12-10 | 11:30 AM (uploaded private 10:36 AM; release scheduled for 11:30 AM) | A rescue dog's first Christmas 🎄🐶 #shorts | Diary format: Pepper the grey rescue mutt, living room with Christmas tree (tree dragged in, ornament boop, gift sniff, stocking with his name), loops on the stocking shot | CGIGn5chNxQ | videos/2026-12-06-rescue-dog-first-christmas.mp4 |
