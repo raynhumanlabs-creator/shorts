@@ -55,3 +55,4 @@ One row per Short. Times are US Eastern. Keep it up to date: future sessions rea
 | 2026-12-10 | 2:30 PM: release failed (Christmas Short CGIGn5chNxQ: YouTube returned 403 quotaExceeded at 1:54 PM; still private, release moved to Dec 11 11:30 AM) | — | — | — | — |
 | 2026-12-10 | 6:30 PM: skipped (YouTube API quota used up until 3 AM ET) | — | — | — | — |
 | 2026-12-10 | 9:00 PM: skipped (YouTube API quota used up until 3 AM ET) | — | — | — | — |
+| 2026-12-11 | 11:30 AM: reserved for the Christmas Short release (CGIGn5chNxQ, scheduled); no new upload before it so the release isn't blocked by the YouTube API quota | — | — | — | — |
