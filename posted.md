@@ -58,3 +58,4 @@ One row per Short. Times are US Eastern. Keep it up to date: future sessions rea
 | 2026-12-11 | 11:30 AM: missed (Christmas Short CGIGn5chNxQ release waited on an approval nobody answered; still private) | — | — | — | — |
 | 2026-12-11 | 2:30 PM: missed (Christmas Short CGIGn5chNxQ release waited on an approval nobody answered; still private) | — | — | — | — |
 | 2026-12-11 | 6:30 PM: missed (Christmas Short CGIGn5chNxQ release waited on an approval nobody answered; still private) | — | — | — | — |
+| 2026-12-11 | 9:00 PM: missed (Christmas Short CGIGn5chNxQ release waited on an approval nobody answered; still private) | — | — | — | — |
