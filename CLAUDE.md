@@ -62,7 +62,9 @@ by hand. Check the most recent go-live time in `posted.md`. If the next slot is 
 saying "skipped (spacing)" and stop. Several Shorts from a new channel going public close together compete for the
 same test audience.
 
-Four Shorts a day for a US Eastern audience, live at about **11:30 AM, 2:30 PM, 6:30 PM and 9:00 PM ET**.
-The schedule runs inside the original Claude session, the one with the Composio connector and push access to this repo,
-at about 10:13 AM, 1:13 PM, 5:13 PM and 7:13 PM ET. Each run makes one Short for the next free slot, uploads it
-privately, and uses `send_later` to make it public at the slot time.
+**One Short a day** (the user's choice on Dec 16, 2026). The YouTube connection's API quota resets at 3 AM ET and is
+usually used up by other users of the same Composio YouTube app by about 9:30–10 AM ET (403 `quotaExceeded`), so every
+YouTube call has to happen early in the morning. The daily run starts at about **8:13 AM ET** inside the original Claude
+session, the one with the Composio connector and push access to this repo. It releases any Short that's already
+uploaded but still private, or makes, uploads and releases one new Short right away. Upload and release calls need the
+user's approval unless the session is in Auto mode. If YouTube says `quotaExceeded`, log it and don't retry until the next morning.

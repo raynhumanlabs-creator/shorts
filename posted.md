@@ -75,3 +75,4 @@ One row per Short. Times are US Eastern. Keep it up to date: future sessions rea
 | 2026-12-15 | 2:30 PM: skipped (YouTube API quota already used up at 9:44 AM; resets 3 AM ET) | — | — | — | — |
 | 2026-12-15 | 6:30 PM: skipped (YouTube API quota already used up at 9:44 AM; resets 3 AM ET) | — | — | — | — |
 | 2026-12-15 | 9:00 PM: skipped (YouTube API quota already used up at 9:44 AM; resets 3 AM ET) | — | — | — | — |
+| 2026-12-16 | 10:11 AM: release failed (Christmas Short CGIGn5chNxQ: approved, but YouTube returned 403 quotaExceeded; still private). Schedule changed to one Short a day, early morning | — | — | — | — |
