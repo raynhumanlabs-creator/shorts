@@ -78,3 +78,4 @@ One row per Short. Times are US Eastern. Keep it up to date: future sessions rea
 | 2026-12-16 | 10:11 AM: release failed (Christmas Short CGIGn5chNxQ: approved, but YouTube returned 403 quotaExceeded; still private). Schedule changed to one Short a day, early morning | — | — | — | — |
 | 2026-12-17 | 8:14 AM: release missed (Christmas Short CGIGn5chNxQ release waited on an approval nobody answered; still private) | — | — | — | — |
 | 2026-12-18 | 1:43 PM: release failed (Christmas Short CGIGn5chNxQ: the approval came at about 1:43 PM, by then YouTube returned 403 quotaExceeded; still private) | — | — | — | — |
+| 2026-12-19 | about 7:32 PM (went live; release call succeeded once approved, uploaded Dec 10) | A rescue dog's first Christmas 🎄🐶 #shorts | Diary format: Pepper the grey rescue mutt, living room with Christmas tree | CGIGn5chNxQ | videos/2026-12-06-rescue-dog-first-christmas.mp4 |
