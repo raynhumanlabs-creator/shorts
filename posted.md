@@ -84,3 +84,4 @@ One row per Short. Times are US Eastern. Keep it up to date: future sessions rea
 | 2026-12-22 | 10:51 AM (went live; released the Dec 21 upload once approved) | What your dog does on Christmas Eve while you sleep 🎄🐶 #shorts | Corgi on Christmas Eve, Christmas living room | 7ar8Ol7fkOs | videos/2026-12-21-dog-on-christmas-eve.mp4 |
 | 2026-12-23 | 8:21 AM: missed (snowy-town Short rendered and pushed, but the Composio staging waited on an approval nobody answered; moved to Dec 24) | — | — | — | videos/2026-12-23-in-this-town-dogs-deliver-presents.mp4 |
 | 2026-12-24 | 8:14 AM: missed (snowy-town Short: the Composio staging waited on an approval nobody answered; moved to Dec 25) | — | — | — | videos/2026-12-23-in-this-town-dogs-deliver-presents.mp4 |
+| 2026-12-25 | 8:14 AM: missed (snowy-town Short: the Composio staging waited on an approval nobody answered; moved to Dec 26) | — | — | — | videos/2026-12-23-in-this-town-dogs-deliver-presents.mp4 |
