@@ -88,3 +88,4 @@ One row per Short. Times are US Eastern. Keep it up to date: future sessions rea
 | 2026-12-26 | 8:14 AM: missed (snowy-town Short: the Composio staging waited on an approval nobody answered; moved to Dec 27) | — | — | — | videos/2026-12-23-in-this-town-dogs-deliver-presents.mp4 |
 | 2026-12-27 | 8:14 AM: missed (snowy-town Short: the Composio staging waited on an approval nobody answered; now too late for Christmas, kept in videos/ for next year) | — | — | — | videos/2026-12-23-in-this-town-dogs-deliver-presents.mp4 |
 | 2026-12-28 | 8:20 AM: missed (bath Short rendered and pushed, but the Composio staging waited on an approval nobody answered; moved to Dec 29) | — | — | — | videos/2026-12-28-your-dog-vs-the-bath.mp4 |
+| 2026-12-29 | 8:14 AM: missed (bath Short: the Composio staging waited on an approval nobody answered; moved to Dec 30) | — | — | — | videos/2026-12-28-your-dog-vs-the-bath.mp4 |
